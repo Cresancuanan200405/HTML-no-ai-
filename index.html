@@ -1,0 +1,69 @@
+<!doctype html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Cuanan</title>
+		<link rel="stylesheet" href="style.css" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	</head>
+
+    <nav>
+        <ul class="topnav">
+            <a class="active" href="#"><i class="fa fa-fw fa-home"></i> Home</a>
+            <li><a href="https://github.com/Cresancuanan200405"><i class="fa fa-fw fa-github-alt"></i> My Github Account</a></li>
+            <a href="#"><i class="fa fa-fw fa-address-book"></i> Contact</a>
+			<li><a href="#about"><i class="fa fa-fw fa-address-book"></i> About</a></li>
+			<div class="search-container">
+				<form action="/action_page.php">.
+					<input type="text" placeholder="Search.." name="search">
+					<button type="submit"><i class="fa fa-search"></i></button>
+				</form>
+			</div>
+        </ul>
+    </nav>
+
+	<body>
+		<h1>Hello, This is my website</h1>
+		<p>I am a junior developer and I am still learning</p>
+		<script>
+			const images = [
+  				"1.jpg",
+  				"2.jpg",
+  				"3.jpg",
+  				"4.jpg",
+ 				"5.jpg",
+				"6.jpg"
+			];
+
+		window.addEventListener("scroll", function () {
+ 			const scrollY = window.scrollY;
+  			const windowHeight = window.innerHeight;
+  			const index = Math.floor(scrollY / windowHeight) % images.length;
+
+  			document.body.style.backgroundImage = `url('${images[index]}')`;
+			});
+		</script>
+
+		<div class="bg-text">HI</div>
+	</body>
+
+	<div class="flip-card">
+ 		<div class="flip-card-inner">
+    		<div class="flip-card-front">
+      			<img src="john.jpg" alt="Avatar" style="width:300px;height:300px;">
+    		</div>
+   		 	<div class="flip-card-back">
+      			<h1>John lloyd</h1> 
+      			<p>Housewife</p> 
+     			<p>We love that guy</p>
+    		</div>
+  		</div>
+	</div>
+
+
+	<div class="footer">
+		<p>Footer nako ni</p>
+	</div>
+
+</html>
