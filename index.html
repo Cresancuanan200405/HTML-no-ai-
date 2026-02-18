@@ -1,69 +1,109 @@
 <!doctype html>
+<html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>Cuanan</title>
-		<link rel="stylesheet" href="style.css" />
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Portfolio</title>
+		<meta name="description" content="Simple portfolio — projects, about, contact." />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+		<link rel="stylesheet" href="css/styles.css" />
 	</head>
 
-    <nav>
-        <ul class="topnav">
-            <a class="active" href="#"><i class="fa fa-fw fa-home"></i> Home</a>
-            <li><a href="https://github.com/Cresancuanan200405"><i class="fa fa-fw fa-github-alt"></i> My Github Account</a></li>
-            <a href="#"><i class="fa fa-fw fa-address-book"></i> Contact</a>
-			<li><a href="#about"><i class="fa fa-fw fa-address-book"></i> About</a></li>
-			<div class="search-container">
-				<form action="/action_page.php">.
-					<input type="text" placeholder="Search.." name="search">
-					<button type="submit"><i class="fa fa-search"></i></button>
-				</form>
-			</div>
-        </ul>
-    </nav>
-
 	<body>
-		<h1>Hello, This is my website</h1>
-		<p>I am a junior developer and I am still learning</p>
-		<script>
-			const images = [
-  				"1.jpg",
-  				"2.jpg",
-  				"3.jpg",
-  				"4.jpg",
- 				"5.jpg",
-				"6.jpg"
-			];
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">Cresan Cuanan</a>
+				<button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+				<nav id="nav" class="site-nav" aria-label="Primary">
+					<ul class="menu">
+						<li><a href="#about">About</a></li>
+						<li><a href="#projects">Projects</a></li>
+						<li><a href="#contact">Contact</a></li>
+						<li><a href="https://github.com/Cresancuanan200405">GitHub</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
 
-		window.addEventListener("scroll", function () {
- 			const scrollY = window.scrollY;
-  			const windowHeight = window.innerHeight;
-  			const index = Math.floor(scrollY / windowHeight) % images.length;
+		<main>
+			<section class="hero">
+				<div class="container">
+					<h1 class="hero-title">Hi I'm Cresan Cuanan</h1>
+					<p class="hero-sub">A front-end developer who builds accessible, responsive web experiences.</p>
+					<p><a class="btn" href="#projects">View projects</a></p>
+				</div>
+			</section>
 
-  			document.body.style.backgroundImage = `url('${images[index]}')`;
-			});
-		</script>
+			<section id="about" class="about">
+				<div class="container">
+					<h2>About</h2>
+					<p>I design and develop modern web interfaces. I focus on clarity, performance and accessibility.</p>
+					<ul class="skills">
+						<li>HTML &amp; CSS</li>
+						<li>JavaScript</li>
+						<li>Responsive design</li>
+					</ul>
+				</div>
+			</section>
 
-		<div class="bg-text">HI</div>
+			<section id="projects" class="projects">
+				<div class="container">
+					<h2>Projects</h2>
+					<div class="grid">
+						<article class="card">
+							<img src="1.jpg" alt="Project 1 screenshot" />
+							<h3>Project One</h3>
+							<p>Clean UI with focus on accessibility and performance.</p>
+						</article>
+						<article class="card">
+							<img src="2.jpg" alt="Project 2 screenshot" />
+							<h3>Project Two</h3>
+							<p>Interactive data visualization and charts.</p>
+						</article>
+						<article class="card">
+							<img src="3.jpg" alt="Project 3 screenshot" />
+							<h3>Project Three</h3>
+							<p>Responsive landing page with marketing conversion optimizations.</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact" class="contact">
+				<div class="container">
+					<h2>Contact</h2>
+					<form id="contactForm" novalidate>
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" required />
+
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" required />
+
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="5" required></textarea>
+
+						<div class="form-row">
+							<button class="btn primary" type="submit">Send message</button>
+						</div>
+						<p id="formMsg" class="form-msg" aria-live="polite"></p>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<small>&copy; <span id="year"></span> Cresan Cuanan — All Rights Reserved.</small>
+				<ul class="social">
+					<li><a href="#"><i class="fab fa-facebook-f icon"></i></a></li>
+					<li><a href="#"><i class="fab fa-twitter icon"></i></a></li>
+					<li><a href="#"><i class="fab fa-linkedin-in icon"></i></a></li>
+					<li><a href="#"><i class="fab fa-google-plus-g icon"></i></a></li>
+				</ul>
+			</div>
+		</footer>
+
+		<script src="js/main.js" defer></script>
 	</body>
-
-	<div class="flip-card">
- 		<div class="flip-card-inner">
-    		<div class="flip-card-front">
-      			<img src="john.jpg" alt="Avatar" style="width:300px;height:300px;">
-    		</div>
-   		 	<div class="flip-card-back">
-      			<h1>John lloyd</h1> 
-      			<p>Housewife</p> 
-     			<p>We love that guy</p>
-    		</div>
-  		</div>
-	</div>
-
-
-	<div class="footer">
-		<p>Footer nako ni</p>
-	</div>
-
 </html>
+

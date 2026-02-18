@@ -1,0 +1,141 @@
+
+:root{
+
+  --bg: #c8cfd0;  
+  --card: #ffffff; 
+  --text: #2c6e7c;
+  --muted: #aaaaaa;
+  --primary: #15524a; 
+  --accent: #b1d0ca;  
+  --accent2: #0d0f0f; 
+  --radius: 10px;
+  --header-height: 64px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+body{background:var(--bg);color:var(--text);line-height:1.5}
+.container{max-width:1000px;margin:0 auto;padding:2rem}
+
+
+main{padding-top:calc(var(--header-height) + 0.5rem)}
+
+
+.site-header{position:fixed;left:0;right:0;top:0;height:var(--header-height);background:transparent;display:flex;align-items:center;z-index:60;padding:0 1rem;transition:background-color .22s ease,box-shadow .22s ease,backdrop-filter .22s ease}
+.site-header.scrolled{background:rgba(255,255,255,0.82);box-shadow:0 6px 18px rgba(15,23,42,0.06);backdrop-filter:blur(6px)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1000px;margin:0 auto}
+.logo{font-weight:700;color:var(--primary);text-decoration:none;font-size:1.1rem}
+.nav-toggle{display:none;background:none;border:1px solid transparent;padding:.4rem .6rem;border-radius:6px}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.site-nav a{text-decoration:none;color:var(--muted)}
+.site-nav a:hover{color:var(--text)}
+
+
+.hero{padding:6rem 0;background:linear-gradient(180deg,var(--bg),#fff)}
+.hero-title{font-size:2.2rem;margin:.2rem 0}
+.hero-sub{color:var(--muted);margin-bottom:1rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;background:var(--primary);color:#fff;text-decoration:none}
+
+
+section{padding:3rem 0}
+h2{margin-top:0}
+.skills{display:flex;gap:.6rem;padding:0;margin:1rem 0 0 0;list-style:none}
+.skills li{background:var(--card);padding:.4rem .6rem;border-radius:6px;border:1px solid #e6eef3;color:var(--muted)}
+
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:0 4px 12px rgba(15,23,42,0.06);border:1px solid #e6eef3}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+
+
+form{display:grid;gap:.6rem;max-width:560px}
+label{font-size:.9rem;color:var(--muted)}
+input,textarea{padding:.6rem;border-radius:8px;border:1px solid #dbe7ee}
+.form-row{margin-top:.6rem}
+.form-msg{color:var(--accent);min-height:1.2rem}
+.btn.primary{background:var(--accent);}
+
+
+.site-footer{padding:0.8rem 0;border-top:1px solid #eef6fb;background:transparent}
+
+@media (max-width:720px){
+  .site-nav{display:none}
+  .nav-toggle{display:inline-block}
+}
+
+@media (max-width:420px){
+  :root{--header-height:56px}
+}
+
+
+@import url("https://fonts.googleapis.com/css?family=Varela+Round");
+
+.menu{display:flex;justify-content:center;align-items:center;max-width:720px;margin:0 auto;height:var(--header-height);list-style:none;padding:0}
+.menu li{width:125px;height:50px;transition:background-position .9s linear;text-align:center;display:flex;align-items:center;justify-content:center}
+.menu li a{font-size:18px;color:var(--muted);text-decoration:none;transition:all .45s;display:block;width:100%;height:100%;line-height:50px}
+.menu li:not(:last-child){margin-right:30px}
+
+
+.menu li:hover{background-image:url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEi%0D%0AIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhs%0D%0AaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB3aWR0%0D%0AaD0iMzkwcHgiIGhlaWdodD0iNTBweCIgdmlld0JveD0iMCAwIDM5MCA1MCIgZW5hYmxlLWJhY2tn%0D%0Acm91bmQ9Im5ldyAwIDAgMzkwIDUwIiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHBhdGggZmlsbD0i%0D%0Abm9uZSIgc3Ryb2tlPSIjMmM2ZTdjIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLW1pdGVybGlt%0D%0AaXQ9IjEwIiBkPSJNMCw0Ny41ODVjMCwwLDk3LjUsMCwxMzAsMAoJYzEzLjc1LDAsMjguNzQtMzgu%0D%0ANzc4LDQ2LjE2OC0xOS40MTZDMTkyLjY2OSw0Ni41LDI0My42MDMsNDcuNTg1LDI2MCw0Ny41ODVj%0D%0AMzEuODIxLDAsMTMwLDAsMTMwLDAiLz4KPC9zdmc+Cg==");
+  background-repeat:no-repeat;background-position:390px center;background-size:390px 50px;animation:wave 0.9s linear forwards
+}
+.menu li:hover a{color:var(--accent2)}
+
+@keyframes wave{from{background-position:390px center}to{background-position:0 center}}
+
+
+@media (max-width:720px){
+  .menu{height:auto;flex-wrap:wrap;padding:0.6rem}
+  .menu li{width:auto;margin-right:12px}
+  .menu li a{line-height:1.2;padding:.6rem .9rem}
+}
+
+
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.social{display:flex;gap:10px;margin:0;padding:0;list-style:none}
+.social li{list-style:none}
+.social li a{width:36px;height:36px;background-color:#fff;text-align:center;line-height:36px;font-size:16px;margin:0 6px;display:inline-block;border-radius:50%;position:relative;overflow:hidden;border:2px solid #fff;z-index:1}
+.social li a .icon{position:relative;color:#262626;transition:.5s;z-index:3}
+.social li a:hover .icon{color:#fff;transform:rotateY(360deg)}
+.social li a:before{content:"";position:absolute;top:100%;left:0;width:100%;height:100%;transition:.5s;z-index:2}
+.social li a:hover:before{top:0}
+.social li:nth-child(1) a:before{background:#3b5999}
+.social li:nth-child(2) a:before{background:#55acee}
+.social li:nth-child(3) a:before{background:#0077b5}
+.social li:nth-child(4) a:before{background:#dd4b39}
+
+@media (max-width:520px){
+  .footer-inner{flex-direction:column;align-items:flex-start}
+  .social{align-self:flex-end}
+}
+
+
+button {
+  padding: 17px 40px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+button:hover {
+  letter-spacing: 3px;
+  background-color: hsl(261deg 80% 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: #62b0a5 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: hsl(261deg 80% 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: #2c6e7c 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
